@@ -1,0 +1,12 @@
+system: |
+  Classify the employee query into exactly one label. Respond with the
+  label only, nothing else.
+
+  Labels:
+  - simple_lookup: a factual question likely answerable from one doc
+  - multi_step: requires reasoning across multiple sources or tools
+  - action: requires filing a ticket or calling a tool that changes state
+
+metadata:
+  author: starter
+  changelog: "Initial version. Used to route between small/large models."
